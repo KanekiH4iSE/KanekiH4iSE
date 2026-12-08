@@ -3,7 +3,7 @@
 <style>text{font-family:'JetBrains Mono','Fira Code',Consolas,'SFMono-Regular',Menlo,monospace;font-size:12px;fill:#a39a9b}.h{fill:#e5243b;font-weight:700;font-size:13px}.b{transform-box:fill-box;transform-origin:50% 100%;animation:g .9s cubic-bezier(.2,.8,.2,1) both}@keyframes g{from{transform:scaleY(0)}to{transform:scaleY(1)}}</style>
 <rect x="1" y="1" width="1178" height="298" rx="14" fill="url(#bg)" stroke="#e5243b" stroke-opacity=".28"/>
 <text x="28" y="34">// contribution skyline</text>
-<text x="1152" y="34" text-anchor="end" class="h">167 contributions in the last year</text>
+<text x="1152" y="34" text-anchor="end" class="h">168 contributions in the last year</text>
 <path d="M1065 204h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
 <path d="M1046 204h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
 <g class="b" style="animation-delay:1.06s"><path d="M1027 204v-63.7l6 -7v63.7z" fill="rgb(86,8,18)"/><path d="M1027 140.3h14l6 -7h-14z" fill="rgb(233,160,164)"/><rect x="1027" y="140.3" width="14" height="63.7" fill="rgb(169,25,42)"/></g>
@@ -212,7 +212,7 @@
 <path d="M116 225h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
 <path d="M97 225h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
 <path d="M78 225h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
-<path d="M1060 232h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
+<g class="b" style="animation-delay:1.00s"><path d="M1060 232v-17.2l6 -7v17.2z" fill="rgb(66,8,14)"/><path d="M1060 214.8h14l6 -7h-14z" fill="rgb(225,114,122)"/><rect x="1060" y="214.8" width="14" height="17.2" fill="rgb(124,16,29)"/></g>
 <g class="b" style="animation-delay:0.98s"><path d="M1041 232v-23.5l6 -7v23.5z" fill="rgb(68,8,14)"/><path d="M1041 208.5h14l6 -7h-14z" fill="rgb(226,119,126)"/><rect x="1041" y="208.5" width="14" height="23.5" fill="rgb(129,17,30)"/></g>
 <path d="M1022 232h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
 <path d="M1003 232h14l6 -7h-14z" fill="#e5243b" fill-opacity=".07"/>
